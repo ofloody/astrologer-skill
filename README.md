@@ -1,4 +1,4 @@
-# Astrologer Skill for Claude Code
+# Astrology Skill for Claude Code
 
 A Claude Code skill that turns Claude into a professional astrologer, capable of generating natal chart readings, synastry (compatibility) analyses, and astrocartography (relocation) guidance.
 
